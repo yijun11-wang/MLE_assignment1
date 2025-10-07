@@ -1,0 +1,3 @@
+[Trash Info]
+Path=datamart/gold/gold_feature_store_%7Bsnapshot_date_str%7D.parquet
+DeletionDate=2025-09-22T07:03:21
